@@ -1,4 +1,4 @@
-Feel free to look at these help topics to find the answers you are looking for. 
+Feel free to explore these help topics to find the answers you are looking for. 
 
 - What is T3
 - Downloading
