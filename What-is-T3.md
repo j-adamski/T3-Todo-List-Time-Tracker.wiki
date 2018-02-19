@@ -2,8 +2,9 @@
 
 .....
 
-### Open-Source
+### Open-Source?
 
+YESS!!!!
 T3 is an open source project by students at Loyola University Chicago attending Comp 312: Open-Source Computing 
 
 ### When was it created?
