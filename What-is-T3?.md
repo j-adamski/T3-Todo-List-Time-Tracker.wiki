@@ -1,6 +1,6 @@
 ### Q. Mission Statement?
 
-.....
+To assist those who struggle with time management through a simple, easy to use time tracker. 
 
 ### Q. Open-Source?
 
