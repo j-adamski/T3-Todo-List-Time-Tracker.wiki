@@ -1,7 +1,7 @@
 ### Q. What devices are supported?
 
 T3 is available for downloads on android and ios.
-It is cross compatibility with windows, mac and linux.
+It has cross compatibility with windows, mac and linux.
 
 ### Q. How much memory does it take up?
 
