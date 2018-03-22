@@ -13,7 +13,7 @@ Follow these steps to run on terminal:
 * Type ```cd T3-Todo-List-Time-Tracker``` to change directory to your T3-Todo-List-Time-Tracker folder, and hit Enter.
 Type ```python ./t3.py``` to run your program!
 
-###Linux
+### Linux
 * Create a folder on your computer to use for your Python programs, such as ```~/T3-Todo-List-Time-Tracker```, and save your ```t3.py``` program in that folder.
 * Open up the terminal program. In KDE, open the main menu and select ```Run Command...``` to open Console. In GNOME, open the main menu, open the Applications folder, open the Accessories folder, and select Terminal.
 * Type ```cd ~/T3-Todo-List-Time-Tracker``` to change directory to your T3-Todo-List-Time-Tracker folder, and hit Enter.
