@@ -2,6 +2,7 @@
 
 ######  [What is T3](https://github.com/j-adamski/OSC-Project-2/wiki/What-is-T3%3F)
 ######  [Downloading](https://github.com/j-adamski/OSC-Project-2/wiki/Dowloading)
+######  [Running from the terminal] (https://github.com/j-adamski/OSC-Project-2/wiki/Running )
 ######  [Source Code](https://github.com/j-adamski/OSC-Project-2/wiki/Source-Code)
 ######  [Communication](https://github.com/j-adamski/OSC-Project-2/wiki/Communication)
 ###### [Specific Files](https://github.com/j-adamski/OSC-Project-2/wiki/Specific-Files)
