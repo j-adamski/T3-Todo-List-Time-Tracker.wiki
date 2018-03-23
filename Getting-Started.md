@@ -1,1 +1,1 @@
-Please refer to the file named ````[GettingStarted.md](https://github.com/j-adamski/OSC-Project-2/blob/master/GettingStarted.md).````
+Please refer to the file named [GettingStarted.md](https://github.com/j-adamski/T3-Todo-List-Time-Tracker/blob/master/GettingStarted.md)
