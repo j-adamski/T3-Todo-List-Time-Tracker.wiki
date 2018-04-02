@@ -1,0 +1,1 @@
+To report a bug, click on the "issues" tab and submit a report.
