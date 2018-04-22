@@ -5,7 +5,6 @@
     * [Running from the terminal](https://github.com/j-adamski/T3-Todo-List-Time-Tracker/wiki/Run-on-Terminal)
     * [Source Code](https://github.com/j-adamski/OSC-Project-2/wiki/Source-Code)
     * [Communication](https://github.com/j-adamski/OSC-Project-2/wiki/Communication)
-    * [Specific Files](https://github.com/j-adamski/OSC-Project-2/wiki/Specific-Files)
     * [Getting Started](https://github.com/j-adamski/T3-Todo-List-Time-Tracker/wiki/Getting-Started)
     * [Reporting Bugs](https://github.com/j-adamski/T3-Todo-List-Time-Tracker/wiki/Reporting-Bugs)
 
