@@ -1,12 +1,1 @@
-### Q. Mission Statement?
-
-To assist those who struggle with time management through a **simple**, easy to use time tracker. 
-
-### Q. Open-Source?
-
-YESS!!!!
-T3 is an open source project by students at Loyola University Chicago attending Comp 312: Open-Source Computing
-
-### Q. When was it created?
-
-Spring 2018
+T3 is a program meant to assist those who are struggling with time management by providing a simple to use to do list and time tracker for projects. T3 is an Open Source project by students taking COMP 312 at Loyola University Chicago. It was created in Spring 2018.
