@@ -1,11 +1,12 @@
-30% unit testing of your entire project
+** What kind of testing is used? **
+Python's unittest framework is used for unit tests. We have also used the unittest.mock library to replace parts of the system and test with mock objects.
 
-Discuss tests in general: (What type of test, testing modules you used, etc)
+** Does anything need to be installed to run the tests? **
+No, unittest is included when downloading Python.
 
-Explain if anything needs to be installed to test
+### How do you run the tests?
 
-Show how to run the tests
+1. Open the Command Terminal
+2. Navigate to the folder where the program is stored
+3. Enter `python -m unittest test_t3.py` into the terminal 
 
-Put a png of you running the tests and an example 
-
-Also, and put this section on Sakai, describe how you figured out what constituted 30% of your testing
