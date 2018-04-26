@@ -1,7 +1,7 @@
-** What kind of testing is used? **
+### What kind of testing is used? 
 Python's unittest framework is used for unit tests. We have also used the unittest.mock library to replace parts of the system and test with mock objects.
 
-** Does anything need to be installed to run the tests? **
+### Does anything need to be installed to run the tests?
 No, unittest is included when downloading Python.
 
 ### How do you run the tests?
