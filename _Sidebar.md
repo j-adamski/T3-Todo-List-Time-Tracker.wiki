@@ -6,4 +6,5 @@
     * [Communication](https://github.com/j-adamski/OSC-Project-2/wiki/Communication)
     * [Getting Started](https://github.com/j-adamski/T3-Todo-List-Time-Tracker/wiki/Getting-Started)
     * [Reporting Bugs](https://github.com/j-adamski/T3-Todo-List-Time-Tracker/wiki/Reporting-Bugs)
+    * [Testing] (https://github.com/j-adamski/T3-Todo-List-Time-Tracker/wiki/Testing)
 
